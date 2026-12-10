@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+            <img src="royal-enfield-logo.webp"
+                 alt="Royal Enfield Logo">
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#bikes" class="nav-link">Explore Bikes</a></li>
+            <li><a href="#price" class="nav-link">Bike Prices</a></li>
+            <li><a href="#emi" class="nav-link">EMI & Offers</a></li>
+            <li><a href="#service" class="nav-link">Service</a></li>
+            <li><a href="#about" class="nav-link">Why Choose Us</a></li>
+            <li><a href="#faq" class="nav-link">FAQ</a></li>
+            <li>
+                <a href="#contact" class="nav-cta">
+                    Book a Test Ride
+                </a>
+            </li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero-section" id="home">
+
+    <div class="hero-container">
+
+        <!-- LEFT CONTENT -->
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                DISCOVER THE LEGEND
+            </span>
+
+            <h1>
+                Royal Enfield Showroom in Chennai –
+                <span>Explore Bikes, Prices & Dealers</span>
+            </h1>
+
+            <p class="hero-description">
+                Explore the iconic Royal Enfield motorcycles in Chennai.
+                Compare popular models, check the latest bike prices,
+                explore finance options and find a motorcycle that
+                matches your riding style.
+            </p>
+
+            <div class="hero-highlights">
+                <div class="highlight-item">
+                    <span class="highlight-icon">✓</span>
+                    Explore Popular Bikes
+                </div>
+
+                <div class="highlight-item">
+                    <span class="highlight-icon">✓</span>
+                    Compare Bike Prices
+                </div>
+
+                <div class="highlight-item">
+                    <span class="highlight-icon">✓</span>
+                    Enquire About EMI Options
+                </div>
+
+                <div class="highlight-item">
+                    <span class="highlight-icon">✓</span>
+                    Request a Test Ride
+                </div>
+            </div>
+
+            <a href="#contact" class="hero-button">
+                Explore Your Next Ride
+                <span>→</span>
+            </a>
+
+        </div>
+
+        <!-- RIGHT ENQUIRY FORM -->
+        <div class="hero-form-wrapper" id="contact">
+
+            <div class="form-heading">
+                <span class="form-subtitle">LET'S GET YOU RIDING</span>
+
+                <h2>Enquire Now</h2>
+
+                <p>
+                    Fill in your details and enquire about your
+                    favourite Royal Enfield motorcycle.
+                </p>
+            </div>
+
+            <form class="enquiry-form" id="enquiry-form">
+
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Mobile Number *</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter your mobile number"
+                        autocomplete="tel"
+                        pattern="[6-9][0-9]{9}"
+                        maxlength="10"
+                        inputmode="numeric"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="bike">Select Your Bike *</label>
+
+                    <select id="bike" name="bike" required>
+                        <option value="" disabled selected>
+                            Choose a motorcycle
+                        </option>
+                        <option value="Classic 350">Classic 350</option>
+                        <option value="Hunter 350">Hunter 350</option>
+                        <option value="Bullet 350">Bullet 350</option>
+                        <option value="Meteor 350">Meteor 350</option>
+                        <option value="Himalayan">Himalayan</option>
+                        <option value="Guerrilla 450">Guerrilla 450</option>
+                        <option value="Continental GT 650">Continental GT 650</option>
+                        <option value="Interceptor 650">Interceptor 650</option>
+                        <option value="Other">Other Models</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Preferred Location</label>
+
+                    <select id="location" name="location">
+                        <option value="" disabled selected>
+                            Select your location
+                        </option>
+                        <option value="Velachery">Velachery</option>
+                        <option value="Adyar">Adyar</option>
+                        <option value="Guindy">Guindy</option>
+                        <option value="Tambaram">Tambaram</option>
+                        <option value="Anna Nagar">Anna Nagar</option>
+                        <option value="Other Chennai Location">
+                            Other Chennai Location
+                        </option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message (Optional)</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Tell us what you would like to know..."
+                        rows="3"
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="form-submit">
+                    Submit Enquiry <span>→</span>
+                </button>
+
+                <p class="form-note">
+                    Your details will only be used to respond to your enquiry.
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
